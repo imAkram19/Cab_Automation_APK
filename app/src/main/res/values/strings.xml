@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cab Automation Mobile</string>
+    <string name="accessibility_service_label">Cab Automation WhatsApp Helper</string>
+    <string name="accessibility_service_description">Watches the configured WhatsApp group, preloads your reply, auto-replies to matching pickup texts and follow-up images, and sounds a progressive buzzer.</string>
+</resources>
